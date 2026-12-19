@@ -1,6 +1,6 @@
 # Fogline
 
-[Contract](https://explorer-studio.genlayer.com/address/0x417b2bF32822357Af941cDe2967bCF9E98E2D586) · [Deployment](https://explorer-studio.genlayer.com/transactions/0x10e1b86f117da1488dd467004feff1822f225951b6e20e6406c6c192f95e121c)
+[Play a crossing](https://zuotu295.github.io/fogline-genlayer/) · [Contract](https://explorer-studio.genlayer.com/address/0x417b2bF32822357Af941cDe2967bCF9E98E2D586) · [Deployment](https://explorer-studio.genlayer.com/transactions/0x10e1b86f117da1488dd467004feff1822f225951b6e20e6406c6c192f95e121c)
 
 **Gaming** · Sixteen ferries enter a fog bank. You have five radio questions to isolate one. The fog is adversarial. It always answers in the way that leaves the most ships possible. No server or hidden random seed chooses a winner.
 
