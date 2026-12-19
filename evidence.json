@@ -1,0 +1,112 @@
+{
+  "chain": 61999,
+  "events": [
+    {
+      "name": "deploy",
+      "args": [],
+      "hash": "0x10e1b86f117da1488dd467004feff1822f225951b6e20e6406c6c192f95e121c",
+      "actor": "0x6f71d0dc987F665e565471AB035FCe6228DC8488",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "signal",
+      "args": [
+        "dawn",
+        "Is the sail triangular?",
+        0
+      ],
+      "hash": "0xc67e2be6bbe8e0d6ae6918b870d0aa45621e544751f75c3705fec69b5c943f55",
+      "actor": "0x6f71d0dc987F665e565471AB035FCe6228DC8488",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "signal",
+      "args": [
+        "dawn",
+        "Does it carry fruit?",
+        1
+      ],
+      "hash": "0xbd447d04531c76cd97f9a1a0143198f8c63aa5ff73858462a03ccda2ef30add5",
+      "actor": "0x6f71d0dc987F665e565471AB035FCe6228DC8488",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "signal",
+      "args": [
+        "dawn",
+        "Is its lamp lit?",
+        2
+      ],
+      "hash": "0xa652da247bc89462f340abe582e7e31c1f751dbb8a3e3066543d06f8c07cf01c",
+      "actor": "0x6f71d0dc987F665e565471AB035FCe6228DC8488",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    },
+    {
+      "name": "signal",
+      "args": [
+        "dawn",
+        "Is the flag red?",
+        3
+      ],
+      "hash": "0x2394609949de33c74d9ad7b11438f6cfda59c495558159a62f5099b814542d27",
+      "actor": "0x6f71d0dc987F665e565471AB035FCe6228DC8488",
+      "ok": true,
+      "consensus": "MAJORITY_AGREE",
+      "status": "FINALIZED"
+    }
+  ],
+  "address": "0x417b2bF32822357Af941cDe2967bCF9E98E2D586",
+  "record": {
+    "pool": [
+      0
+    ],
+    "history": [
+      {
+        "question": "Is the sail triangular?",
+        "answer": false,
+        "filters": [
+          "triangular"
+        ],
+        "left": 8
+      },
+      {
+        "question": "Does it carry fruit?",
+        "answer": false,
+        "filters": [
+          "fruit"
+        ],
+        "left": 4
+      },
+      {
+        "question": "Is its lamp lit?",
+        "answer": false,
+        "filters": [
+          "lit"
+        ],
+        "left": 2
+      },
+      {
+        "question": "Is the flag red?",
+        "answer": false,
+        "filters": [
+          "red"
+        ],
+        "left": 1
+      }
+    ],
+    "state": "FOUND"
+  },
+  "browser": {
+    "hash": "0xc405832e6a5fa55bedf3ece8b52a323b0a5800fc4f6a5be35ee8cdd79a197497",
+    "status": "FINALIZED",
+    "consensus": "MAJORITY_AGREE"
+  }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fogline • A game of deduction</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <strong>⚓ Fogline</strong>
+      <nav>
+        <button id="replay">Last crossing</button
+        ><button id="connect">Sign aboard ↗</button>
+      </nav>
+    </header>
+    <main>
+      <div class="mast">
+        <div>
+          <small>THE NIGHT CROSSING　 /　 01</small>
+          <h1>Find the ferry.</h1>
+        </div>
+        <p>
+          Five questions. Sixteen ships. The fog always keeps the larger group.
+          Leave just one ferry in sight.
+        </p>
+      </div>
+      <div class="layout">
+        <section>
+          <div class="strip">
+            <b id="left">16 IN SIGHT</b><span id="pips"></span>
+          </div>
+          <div id="sea"></div>
+          <p id="inspect">
+            Select a ferry to inspect its cargo, sail, lamp and flag.
+          </p>
+        </section>
+        <aside>
+          <small>RADIO ROOM</small>
+          <h2 id="turn">Signal 1 of 5</h2>
+          <form id="radio">
+            <label for="question"
+              >Ask about one trait, or join two with “and”.</label
+            ><textarea
+              required
+              minlength="5"
+              maxlength="160"
+              id="question"
+              placeholder="Is the ferry carrying fruit?"
+            ></textarea
+            ><button class="send" id="send">Transmit　↗</button>
+          </form>
+          <details>
+            <summary>What can I ask?</summary>
+            <p>
+              Sail shape (square or triangular), cargo (letters or fruit), lamp
+              (lit or dark), flag (red or blue). Try “Is the lantern glowing?”
+              Negation works. No OR, names or numbers. Ties keep the lowest ship
+              ID. A question must split the fleet.
+            </p>
+          </details>
+          <div id="history"></div>
+          <button id="again">New crossing</button>
+          <button id="sync">Refresh</button>
+          <div id="status" role="status">Connect to play on Studionet.</div>
+          <a id="tx" target="_blank"></a>
+          <button id="resume" hidden>Resume tracking</button>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      GENLAYER　 /　 STUDIONET　 <a id="contract">Contract ↗</a>　<a
+        id="deployment"
+        >Deployment ↗</a
+      >
+    </footer>
+    <dialog id="wallet">
+      <form method="dialog"><button>×</button></form>
+      <h2>Choose your radio</h2>
+      <p>
+        Use a browser wallet on Studionet. Each question requires one
+        transaction.
+      </p>
+      <div id="choices"></div>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
